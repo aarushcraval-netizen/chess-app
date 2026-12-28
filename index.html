@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17251f">
+    <meta name="description" content="A quiet corner for a thoughtful game of chess.">
+    <title>Chess — The Quiet Move</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="The Quiet Move home">
+        <span class="brand-mark" aria-hidden="true">♞</span>
+        <span>THE QUIET MOVE</span>
+      </a>
+      <span class="topbar-note">A little space to think</span>
+    </header>
+
+    <main class="layout">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR BOARD, YOUR PACE</p>
+        <h1 id="page-title">The next move<br><em>is yours.</em></h1>
+        <p class="intro-copy">A calm place for a classic game. Settle in, take your time, and enjoy the quiet.</p>
+      </section>
+
+      <section class="game" aria-label="Chess game">
+        <div class="board-column">
+          <div class="player-bar" id="black-player">
+            <span class="player-dot black-dot" aria-hidden="true"></span>
+            <span class="player-name">Black</span>
+            <span class="player-clock">YOU</span>
+            <span class="turn-indicator" aria-hidden="true"></span>
+          </div>
+          <div class="board-frame">
+            <div class="board" id="board" role="grid" aria-label="Chess board"></div>
+          </div>
+          <div class="player-bar bottom-player" id="white-player">
+            <span class="player-dot white-dot" aria-hidden="true"></span>
+            <span class="player-name">White</span>
+            <span class="player-clock">YOU</span>
+            <span class="turn-indicator" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <aside class="side-panel" aria-label="Game controls and move history">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow panel-eyebrow">LOCAL GAME</p>
+              <h2>Game room</h2>
+            </div>
+            <span class="room-mark" aria-hidden="true">✳</span>
+          </div>
+
+          <div class="game-status" id="game-status" role="status" aria-live="polite">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span id="status-text">White to move</span>
+          </div>
+
+          <div class="moves-heading">
+            <span>MOVE HISTORY</span>
+            <span id="move-count">0 MOVES</span>
+          </div>
+          <ol class="move-list" id="move-list" aria-label="Move history">
+            <li class="empty-moves">Your first move is waiting.</li>
+          </ol>
+
+          <div class="controls">
+            <button class="button button-primary" id="new-game" type="button">
+              <span aria-hidden="true">＋</span> New game
+            </button>
+            <div class="secondary-controls">
+              <button class="button button-secondary" id="undo" type="button" disabled>
+                <span aria-hidden="true">↶</span> Undo
+              </button>
+              <button class="button button-secondary" id="flip" type="button">
+                <span aria-hidden="true">⇅</span> Flip board
+              </button>
+            </div>
+          </div>
+          <p class="panel-footnote"><span aria-hidden="true">♙</span> Two players · one screen</p>
+        </aside>
+      </section>
+
+      <footer class="page-footer">
+        <span>GOOD GAMES ARE NEVER RUSHED.</span>
+        <span>MADE FOR THE MOMENT BETWEEN MOVES</span>
+      </footer>
+    </main>
+
+    <dialog class="promotion-dialog" id="promotion-dialog" aria-labelledby="promotion-title">
+      <form method="dialog">
+        <p class="eyebrow">A PAWN HAS REACHED THE END</p>
+        <h2 id="promotion-title">Choose its new form</h2>
+        <div class="promotion-choices" id="promotion-choices"></div>
+      </form>
+    </dialog>
+  </body>
+</html>
