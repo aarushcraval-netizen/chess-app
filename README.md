@@ -20,4 +20,4 @@ Then visit <http://localhost:8000>. The chess engine tests run with `npm test` a
 
 ## Deployment
 
-Every push to `main` deploys the static site to GitHub Pages through `.github/workflows/pages.yml`.
+For the first deployment, open the repository's **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The session that created this repo cannot change that GitHub setting. After it's enabled, run the **Deploy to GitHub Pages** workflow once (or push to `main`); every later push to `main` deploys automatically through `.github/workflows/pages.yml`.
