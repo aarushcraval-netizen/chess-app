@@ -325,6 +325,7 @@ h1 em { color: #647d69; font-weight: 500; }
   .topbar { height: 62px; padding: 0 20px; }
   .topbar-note { font-size: 10px; }
   .game { grid-template-columns: 1fr; gap: 23px; }
+  .board-column { width: calc(100% + 24px); margin-inline: -12px; }
   .intro { margin-bottom: 24px; }
   .intro-copy { max-width: 340px; margin-top: 12px; }
   .side-panel { min-height: 0; padding: 20px; }
@@ -333,7 +334,7 @@ h1 em { color: #647d69; font-weight: 500; }
 }
 
 @media (max-width: 420px) {
-  .board-frame { padding: 7px; }
+  .board-frame { padding: 5px; }
   .layout { width: calc(100% - 24px); }
   .piece { font-size: 11vw; }
   .side-panel { padding: 17px 15px; }
