@@ -158,7 +158,11 @@ h1 em { color: #647d69; font-weight: 500; }
   user-select: none;
 }
 .square:hover .piece { transform: translateY(-2px); }
-.piece.white { color: #fffefa; text-shadow: 0 1px 1px #334139, 0 2px 1px rgba(28, 37, 30, .42); }
+.piece.white {
+  color: #fbf6e8;
+  -webkit-text-stroke: .45px rgba(38, 52, 44, .45);
+  text-shadow: 0 1px 1px rgba(28, 37, 30, .42);
+}
 .piece.black { color: #26342c; text-shadow: 0 1px 1px rgba(255, 255, 255, .16); }
 .move-dot {
   position: absolute;
